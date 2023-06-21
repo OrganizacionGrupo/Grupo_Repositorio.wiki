@@ -1,7 +1,7 @@
 Bienvenidos!
 El repositorio esta conformado por los siguientes integrantes:
 
-CeCogot - Cecilia Cogot 
+CeCogot - Cecilia Cogot ceciliacogot@gmail.com
 
 Sinistri - Sebastián Balestri balestri@gmail.com
 
