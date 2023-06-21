@@ -3,10 +3,11 @@ El repositorio esta conformado por los siguientes integrantes:
 
 CeCogot - Cecilia Cogot 
 
-Sinistri - Sebastián Balestri 
+Sinistri - Sebastián Balestri balestri@gmail.com
 
 JoaquinCamino12 - Joaquin Nicolas Camino Alonso joaquincamino09@gmail.com
 
 xNachooox2442 - Ignacio Bonzon
 
 Los demás integrantes que hemos anotado en el formulario ya no están en el grupo por distintas razones (desertaron, problemas personales, etc).
+
